@@ -1,7 +1,7 @@
 ## Hi there 👋
 ![Codewars](https://www.codewars.com/users/AceODiamonds/badges/small)
 
-🌱 I’m currently pursuing a master's degree in Quantum Engineering with focus on Quantum computing and Quantum communication technologies.
+🌱 I have a master's degree in Quantum Engineering with a focus on Quantum computing, algorithms, and Quantum communication technologies.
 
 ## Technical Skills
 - **Quantum computing and communication**: Qiskit, Pennylane and Netsquid frameworks
